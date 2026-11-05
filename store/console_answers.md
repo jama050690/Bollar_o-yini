@@ -10,7 +10,7 @@ Umumiy ma'lumotlar:
 |---|---|
 | Android package | `uz.jamshiddin.aqlli_dostlar` |
 | iOS Bundle ID | `uz.aqllidostlar.aqlliDostlar` |
-| Versiya | `1.0.0 (1)` |
+| Versiya | `1.0.2 (3)` |
 | Maxfiylik siyosati | https://jama050690.github.io/Bollar_o-yini/privacy-policy.html |
 | Aloqa | `jbm050690@gmail.com` |
 
@@ -37,13 +37,13 @@ hisob qaytadan boshlanishi mumkin, shuning uchun **15–20 kishi** taklif qiling
 ### A.2 Release notes (yopiq test)
 ```
 <uz-UZ>
-Sinov versiyasi: 30 ta ta'limiy o'yin, ota-ona paneli, kunlik vaqt chegarasi, yutuqlar va sertifikat.
+Sinov versiyasi: 31 ta ta'limiy o'yin, ota-ona paneli, kunlik vaqt chegarasi, yutuqlar va sertifikat.
 </uz-UZ>
 <ru-RU>
-Тестовая версия: 30 обучающих игр, родительская панель, дневной лимит времени, награды и сертификат.
+Тестовая версия: 31 обучающая игра, родительская панель, дневной лимит времени, награды и сертификат.
 </ru-RU>
 <en-US>
-Test build: 30 educational games, parent panel, daily time limit, achievements and certificate.
+Test build: 31 educational games, parent panel, daily time limit, achievements and certificate.
 </en-US>
 ```
 
@@ -92,7 +92,7 @@ Rahmat! 🙏
 - **How does the app provide value?** `Free offline educational games in Uzbek: math, reading, logic and memory, with no ads or data collection.`
 - **Expected installs in first year:** *0–10K*
 - **What changes did you make based on testing?** *(haqiqiy o'zgarishlar)*
-- **How did you decide the app is ready?** `All 30 games were completed by testers on several Android devices without crashes.`
+- **How did you decide the app is ready?** `All 31 games were completed by testers on several Android devices without crashes.`
 
 > ⚠️ Javoblar **haqiqiy** bo'lsin: Google sun'iy/bir xil javoblarni rad etadi.
 > Testerlardan kelgan fikrlarni 14 kun davomida yozib boring.
@@ -110,9 +110,6 @@ Rahmat! 🙏
 | Secondary category | **Games → Educational** (ixtiyoriy) |
 | Content Rights | **No**, it does not contain third-party content |
 | Primary language | Uzbek (bo'lmasa English (U.S.)) |
-
-> ⚠️ Qurilmadagi nom: iOS'da `Aqlli Dostlar` (apostrofsiz), Android'da `Aqlli Do'stlar`.
-> Bu rad etish sababi emas, lekin keyinchalik birxillashtirish tavsiya etiladi.
 
 ### B.2 App Privacy (Data Collection)
 - **Do you or your third-party partners collect data from this app?** → **No, we do not collect data from this app**
@@ -165,15 +162,15 @@ Thank you for reviewing "Aqlli Do'stlar" (Smart Friends), a free offline educati
 - No account or login is needed. On first launch, create a child profile (any name, choose an age). Age 5–7, 8–9 or 10–12 opens the matching set of games.
 - The app works fully offline. It has no ads, no in-app purchases, no analytics, no tracking and no third-party SDKs. All data (profiles, stars, settings) is stored only on the device.
 - Parental gate: the parent area (lock icon 🔒 on the home screen) is protected. On first entry the parent taps "I'm a grown-up" and solves a two-digit multiplication question (e.g. 17 × 6), then sets a 4-digit PIN. The same gate protects "Forgot PIN".
-- The parent area contains: daily time limit, sound settings, progress report, interface language (Uzbek / Russian / English), Privacy Policy and About. Game content is in Uzbek.
+- The parent area contains: daily time limit, sound settings, progress report, interface language (Uzbek / Russian / English), Privacy Policy and About. Game content is in Uzbek; the Alphabets, Counting, Translate and Translate+ games also teach Russian, English, Korean and Arabic.
 - There are no external links, web views or purchase flows in the app.
 ```
 
 ### B.6 Version Information
 - **Screenshots:**
   - iPad 13": `store/screenshots/ipad/` (6 ta, 2064×2752) ✅
-  - iPhone 6.9": hali olinmagan (iPhone 17 Pro Max simulyatorida xuddi shu test bilan olinadi).
-- **Promotional text:** `Reklamasiz, internetsiz 30 ta ta'limiy o'yin — matematika, o'qish, mantiq va xotira!`
+  - iPhone 6.9": `store/screenshots/iphone/` (6 ta, 1320×2868) ✅
+- **Promotional text:** `Reklamasiz, internetsiz 31 ta ta'limiy o'yin — matematika, o'qish, mantiq va xotira!`
 - **Keywords** (100 belgigacha, vergul bilan, bo'shliqsiz):
   `bolalar,o'yin,ta'lim,matematika,alifbo,harflar,sanash,xotira,mantiq,maktab,o'zbek,ingliz`
 - **Support URL:** `https://github.com/jama050690/Bollar_o-yini` (yoki privacy sahifasi)
