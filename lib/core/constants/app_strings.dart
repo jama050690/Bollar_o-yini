@@ -72,6 +72,18 @@ abstract final class AppStrings {
   static String get sortByShape =>
       _t('Shakliga qarab sarala', 'Разложи по форме', 'Sort by shape');
 
+  static String get wasteSortingTitle =>
+      _t('Chiqindi saralash', 'Сортировка мусора', 'Recycling');
+  static String get wasteSortingHint => _t(
+        "Chiqindini to'g'ri qutiga sol",
+        'Положи мусор в нужный бак',
+        'Put the trash in the right bin',
+      );
+  static String get wastePaper => _t("Qog'oz", 'Бумага', 'Paper');
+  static String get wastePlastic => _t('Plastik', 'Пластик', 'Plastic');
+  static String get wasteGlass => _t('Shisha', 'Стекло', 'Glass');
+  static String get wasteOrganic => _t('Organik', 'Органика', 'Food');
+
   // ---------- Modul A (qo'shimcha) ----------
   static String get timesTableTitle => _t('Karra jadvali', 'Таблица умножения', 'Times tables');
   static String timesLevel(int max) => '×1 – ×$max';

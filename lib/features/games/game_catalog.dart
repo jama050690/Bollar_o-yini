@@ -32,6 +32,7 @@ import 'sudoku/sudoku_screen.dart';
 import 'times_table/times_table_screen.dart';
 import 'translate/translate_screen.dart';
 import 'translate_plus/translate_plus_screen.dart';
+import 'waste_sorting/waste_sorting_screen.dart';
 import 'word_builder/word_builder_screen.dart';
 
 /// Bitta mini-o'yin haqida ma'lumot. Har bir o'yin mustaqil papkada (FR-3).
@@ -122,6 +123,13 @@ List<GameInfo> get gameCatalog => [
     emoji: '🔁',
     group: AgeGroup.a,
     builder: () => const PatternsScreen(),
+  ),
+  GameInfo(
+    id: 'waste_sorting',
+    title: AppStrings.wasteSortingTitle,
+    emoji: '♻️',
+    group: AgeGroup.a,
+    builder: () => const WasteSortingScreen(),
   ),
   // ---------- Modul B (8–9 yosh) ----------
   GameInfo(
