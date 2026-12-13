@@ -58,6 +58,9 @@ const kGameSubjects = {
   'speed_math': Subject.math,
   'sudoku': Subject.logic,
   'block_coding': Subject.logic,
+  'waste_sorting': Subject.world,
+  'travel': Subject.world,
+  'travel_plus': Subject.world,
 };
 
 /// Bir kunlik o'yin vaqti.
