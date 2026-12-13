@@ -32,6 +32,7 @@ import 'sudoku/sudoku_screen.dart';
 import 'times_table/times_table_screen.dart';
 import 'translate/translate_screen.dart';
 import 'translate_plus/translate_plus_screen.dart';
+import 'travel/travel_screen.dart';
 import 'waste_sorting/waste_sorting_screen.dart';
 import 'word_builder/word_builder_screen.dart';
 
@@ -203,6 +204,13 @@ List<GameInfo> get gameCatalog => [
     builder: () => const FractionsScreen(),
   ),
   GameInfo(
+    id: 'travel',
+    title: AppStrings.travelTitle,
+    emoji: '🧳',
+    group: AgeGroup.b,
+    builder: () => const TravelScreen(gameId: 'travel', hard: false),
+  ),
+  GameInfo(
     id: 'equations',
     title: AppStrings.equationsTitle,
     emoji: '✖️',
@@ -278,6 +286,13 @@ List<GameInfo> get gameCatalog => [
     emoji: '🤖',
     group: AgeGroup.c,
     builder: () => const BlockCodingScreen(),
+  ),
+  GameInfo(
+    id: 'travel_plus',
+    title: AppStrings.travelPlusTitle,
+    emoji: '✈️',
+    group: AgeGroup.c,
+    builder: () => const TravelScreen(gameId: 'travel_plus', hard: true),
   ),
 ];
 

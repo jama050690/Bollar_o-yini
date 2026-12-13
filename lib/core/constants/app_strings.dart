@@ -84,6 +84,19 @@ abstract final class AppStrings {
   static String get wasteGlass => _t('Shisha', 'Стекло', 'Glass');
   static String get wasteOrganic => _t('Organik', 'Органика', 'Food');
 
+  // ---------- Sayohat ----------
+  static String get travelTitle => _t('Sayohat', 'Путешествие', 'Travel');
+  static String get travelPlusTitle => _t('Sayohat+', 'Путешествие+', 'Travel+');
+  static String get travelChooseCity =>
+      _t('Qaysi shaharga boramiz?', 'Куда поедем?', 'Where shall we go?');
+  static String travelGoingTo(String city) =>
+      _t('$city sari yoʻl oldik!', 'Едем: $city!', 'Off to $city!');
+  static String travelStamps(int visited, int total) =>
+      _t('🛂 Muhrlar: $visited / $total', '🛂 Печати: $visited / $total', '🛂 Stamps: $visited / $total');
+  static String get travelDidYouKnow => _t('Bilasanmi? 🤔', 'А ты знал? 🤔', 'Did you know? 🤔');
+  static String get travelStartQuiz =>
+      _t('Savollarga oʻtamiz ➡️', 'К вопросам ➡️', 'To the questions ➡️');
+
   // ---------- Modul A (qo'shimcha) ----------
   static String get timesTableTitle => _t('Karra jadvali', 'Таблица умножения', 'Times tables');
   static String timesLevel(int max) => '×1 – ×$max';
